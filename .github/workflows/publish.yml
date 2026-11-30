@@ -16,16 +16,16 @@ jobs:
     steps:
       - uses: actions/checkout@v7  # nosemgrep
 
-      - name: Install pnpm
-        uses: pnpm/action-setup@v6  # nosemgrep
-        with:
-          version: 10
-
       - name: Setup Node.js
         uses: actions/setup-node@v7  # nosemgrep
         with:
           node-version: 26
           registry-url: 'https://registry.npmjs.org'
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6  # nosemgrep
+        with:
+          version: 10
 
       - name: Install dependencies
         run: pnpm install
