@@ -28,13 +28,19 @@
 - Sunday-Start 规范：所有教学周严格从周日开始，到周六结束，与武大作息一致。
 - 多语言支持：TypeScript/npm、Dart/Flutter、Go 三种语言原生导入，数据零重复。
 - 自动更新：支持在线订阅，校历更新时自动同步。
-- 网页预览：通过 [calendar.whu.sb](https://calendar.whu.sb) 动态加载并提供下载。
+- 网页入口：通过 [官网校历页](https://www.whu.sb/calendar/) 下载、订阅和查看导入教程。
 
 ## 快速开始
 
 ### 在线使用
 
-访问 [项目主页](https://calendar.whu.sb/) 直接预览并下载所需的校历文件。
+访问 [官网校历页](https://www.whu.sb/calendar/) 下载或订阅校历。
+
+`calendar.whu.sb` 继续提供全部 ICS、`years.json` 和范围下载 API，数据源与订阅地址不变。
+旧站只在根 `index.html` 中跳转网页首页，不配置域名或通配重定向。
+CI 继续在生成数据后把该 HTML 和 `assets/` 复制到 `dist/` 发布 GitHub Pages。
+官网通过跨域 GET 读取 `years.json`，托管服务须保留允许官网读取的 CORS 响应头。
+范围 API `/api/2024-2026.ics` 包含 2024-2025 和 2025-2026 两个学年的完整事件。
 
 ### TypeScript / npm
 
@@ -141,7 +147,7 @@ whu-calendar/
 │   ├── *.ics               # 生成的 ICS 文件
 │   ├── browser.js          # 浏览器 ESM bundle（数据内联）
 │   └── years.json          # 供前端使用的年份元数据
-├── index.html              # 项目主页
+├── index.html              # 仅网页首页跳转到官网；数据地址不变
 └── README.md
 ```
 
@@ -187,7 +193,7 @@ whu-calendar/
 
 ## 联系方式
 
-- 项目主页：[Calendar by WHU.sb](https://calendar.whu.sb/)
+- 项目主页：[Calendar by WHU.sb](https://www.whu.sb/calendar/)
 - 问题反馈：[GitHub Issues](https://github.com/ClosedWHU/WHU-Calendar/issues)
 
 ## Star History
