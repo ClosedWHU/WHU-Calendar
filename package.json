@@ -21,7 +21,8 @@
   ],
   "scripts": {
     "build": "node scripts/gen-browser-data.mjs && tsx src/engine.ts && tsc && esbuild src/browser.ts --bundle --format=esm --outfile=dist/browser.js",
-    "generate": "tsx src/engine.ts"
+    "generate": "tsx src/engine.ts",
+    "sync:national-makeup-workdays": "node scripts/sync-national-makeup-workdays.mjs"
   },
   "dependencies": {
     "ics": "^3.12.1",

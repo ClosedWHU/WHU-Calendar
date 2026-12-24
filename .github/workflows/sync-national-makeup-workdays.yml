@@ -1,0 +1,49 @@
+name: Sync national makeup workday candidates
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7 # nosemgrep
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7 # nosemgrep
+        with:
+          node-version: 26
+
+      - name: Generate candidate events
+        run: node scripts/sync-national-makeup-workdays.mjs
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Validate generated data
+        run: pnpm run build
+
+      - name: Create or update review PR
+        uses: peter-evans/create-pull-request@v7 # nosemgrep
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/national-makeup-workday-candidates
+          delete-branch: true
+          commit-message: 'data: add national makeup workday candidates'
+          title: 'data: review national makeup workday candidates'
+          body: |
+            This PR was generated from the `workday-cn` static dataset.
+
+            The added events are explicitly marked as candidates. Please verify
+            each date against Wuhan University’s official calendar or notice
+            before merging. National statutory arrangements do not automatically
+            prove that the university held classes on the same date.
+
+            Source: https://github.com/honxinn/workday-cn
+          add-paths: data/*.json

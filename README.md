@@ -175,6 +175,16 @@ whu-calendar/
 3. 运行 `pnpm run build` 重新生成资源。
 4. 运行 `npx tsx src/check-alignment.ts` 进行审计。
 
+### 全国调休数据候选同步
+
+仓库会每周从 [`workday-cn`](https://github.com/honxinn/workday-cn) 检查全国法定节假日调休补班日期，并自动创建一个待审核 PR。脚本也可以手动运行：
+
+```bash
+pnpm run sync:national-makeup-workdays
+```
+
+自动生成的事件会标记为“全国调休补班候选”。全国安排不能直接证明武汉大学在该日期上课，合并前必须对照武汉大学正式校历或通知逐条确认。官方国务院办公厅通知是最终依据，第三方数据只用于发现遗漏和生成候选。
+
 ## 许可证
 
 本项目采用 MIT 许可证——查看 [LICENSE](LICENSE) 文件了解详情。
