@@ -25,12 +25,12 @@
     "sync:national-makeup-workdays": "node scripts/sync-national-makeup-workdays.mjs"
   },
   "dependencies": {
-    "ics": "^3.12.1",
-    "tsx": "^4.23.15",
+    "ics": "^3.13.3",
+    "tsx": "^4.23.16",
     "typescript": "7.0.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
     "nanoid": "^6.0.1",
     "type-fest": "^6.0.3"
