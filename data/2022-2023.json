@@ -210,6 +210,102 @@
       "start": [2023, 7, 16],
       "end": [2023, 9, 3],
       "busyStatus": "FREE"
+    },
+    {
+      "id": "china-makeup-workday-2022-01-29",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2022.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2022, 1, 29],
+      "end": [2022, 1, 30],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2022-01-30",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2022.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2022, 1, 30],
+      "end": [2022, 1, 31],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2022-04-02",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2022.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2022, 4, 2],
+      "end": [2022, 4, 3],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2022-04-24",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2022.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2022, 4, 24],
+      "end": [2022, 4, 25],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2022-05-07",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2022.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2022, 5, 7],
+      "end": [2022, 5, 8],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2022-10-08",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2022.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2022, 10, 8],
+      "end": [2022, 10, 9],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2022-10-09",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2022.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2022, 10, 9],
+      "end": [2022, 10, 10],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2023-01-28",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2023.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2023, 1, 28],
+      "end": [2023, 1, 29],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2023-01-29",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2023.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2023, 1, 29],
+      "end": [2023, 1, 30],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2023-06-25",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2023.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2023, 6, 25],
+      "end": [2023, 6, 26],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2023-10-07",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2023.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2023, 10, 7],
+      "end": [2023, 10, 8],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2023-10-08",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2023.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2023, 10, 8],
+      "end": [2023, 10, 9],
+      "busyStatus": "BUSY"
     }
   ],
   "semesters": [

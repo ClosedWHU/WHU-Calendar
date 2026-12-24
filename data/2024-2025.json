@@ -162,6 +162,110 @@
       "start": [2025, 7, 20],
       "end": [2025, 9, 7],
       "busyStatus": "FREE"
+    },
+    {
+      "id": "china-makeup-workday-2024-02-04",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2024.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2024, 2, 4],
+      "end": [2024, 2, 5],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2024-02-18",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2024.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2024, 2, 18],
+      "end": [2024, 2, 19],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2024-04-07",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2024.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2024, 4, 7],
+      "end": [2024, 4, 8],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2024-04-28",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2024.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2024, 4, 28],
+      "end": [2024, 4, 29],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2024-05-11",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2024.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2024, 5, 11],
+      "end": [2024, 5, 12],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2024-09-14",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2024.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2024, 9, 14],
+      "end": [2024, 9, 15],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2024-09-29",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2024.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2024, 9, 29],
+      "end": [2024, 9, 30],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2024-10-12",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2024.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2024, 10, 12],
+      "end": [2024, 10, 13],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2025-01-26",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2025.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2025, 1, 26],
+      "end": [2025, 1, 27],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2025-02-08",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2025.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2025, 2, 8],
+      "end": [2025, 2, 9],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2025-04-27",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2025.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2025, 4, 27],
+      "end": [2025, 4, 28],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2025-09-28",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2025.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2025, 9, 28],
+      "end": [2025, 9, 29],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2025-10-11",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2025.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2025, 10, 11],
+      "end": [2025, 10, 12],
+      "busyStatus": "BUSY"
     }
   ],
   "semesters": [
