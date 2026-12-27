@@ -30,7 +30,7 @@ jobs:
         run: pnpm run build
 
       - name: Create or update review PR
-        uses: peter-evans/create-pull-request@v7 # nosemgrep
+        uses: peter-evans/create-pull-request@v8 # nosemgrep
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: automation/national-makeup-workday-candidates
