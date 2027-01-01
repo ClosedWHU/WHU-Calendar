@@ -165,6 +165,54 @@
       "start": [2027, 7, 11],
       "end": [2027, 9, 5],
       "busyStatus": "FREE"
+    },
+    {
+      "id": "china-makeup-workday-2026-01-04",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2026.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2026, 1, 4],
+      "end": [2026, 1, 5],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2026-02-14",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2026.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2026, 2, 14],
+      "end": [2026, 2, 15],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2026-02-28",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2026.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2026, 2, 28],
+      "end": [2026, 3, 1],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2026-05-09",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2026.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2026, 5, 9],
+      "end": [2026, 5, 10],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2026-09-20",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2026.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2026, 9, 20],
+      "end": [2026, 9, 21],
+      "busyStatus": "BUSY"
+    },
+    {
+      "id": "china-makeup-workday-2026-10-10",
+      "title": "[全国调休补班候选] 法定节假日调休补班",
+      "description": "候选数据来自 workday-cn（https://raw.githubusercontent.com/honxinn/workday-cn/main/src/holidays/2026.js），需核对武汉大学当年校历后再合入正式数据。",
+      "start": [2026, 10, 10],
+      "end": [2026, 10, 11],
+      "busyStatus": "BUSY"
     }
   ],
   "semesters": [
